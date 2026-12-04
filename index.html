@@ -117,6 +117,8 @@
       <p>  - Added transcension system</p>
 
       <script>
+        const tickRate = 50;
+        if (Number(localStorage.getItem("clicksLocal")) !== 0) {
         let clicks = 0;
       	let multiplier = 1;
       	let cPCBought = false;
@@ -124,7 +126,6 @@
       	let eBayBought = false;
       	let childSizedCageAmount = 0;
       	let children = 0;
-      	const tickRate = 50;
       	let tick = 0;
       	let prestigePoints = 0;
       	let rebirthPoints = 0;
@@ -151,30 +152,31 @@
         let nextPetColorUnlockAtDisplayVisible = false;
         let nextPetColorUnlockAt = 10;
         let whatDoesDNWMeanKnown = false;
-
-        clicks = Number(localStorage.getItem("clicksLocal"));
-        multiplier = Number(localStorage.getItem("multiplierLocal"));
-        cPCBought = localStorage.getItem("cPCBoughtLocal");
-        bagelAmount = Number(localStorage.getItem("bagelAmountLocal"));
-        eBayBought = localStorage.getItem("eBayBoughtLocal");
-        childSizedCageAmount = Number(localStorage.getItem("childSizedCageAmountLocal"));
-        children = Number(localStorage.getItem("childrenLocal"));
-        prestigePoints = Number(localStorage.getItem("prestigesPointsLocal"));
-        rebirthPoints = Number(localStorage.getItem("rebirthPointsLocal"));
-        ascensionPoints = Number(localStorage.getItem("ascensionPointsLocal"));
-        reincarnationPoints = Number(localStorage.getItem("reincarnationPointsLocal"));
-        evolutionPoints = Number(localStorage.getItem("evolutionPointsLocal"));
-        transcentionPoints = Number(localStorage.getItem("transcentionPointsLocal"));
-        prestiges = Number(localStorage.getItem("prestigesLocal"));
-        rebirths = Number(localStorage.getItem("rebirthsLocal"));
-        ascensions = Number(localStorage.getItem("ascensionsLocal"));
-        reincarnations = Number(localStorage.getItem("reincarnationsLocal"));
-        evolutions = Number(localStorage.getItem("evolutionsLocal"));
-        transenctions = Number(localStorage.getItem("transcentionsLocal"));
-        currenceyKeyBought = localStorage.getItem("currencyKeyBoughtLocal");
-        petUnlocked = localStorage.getItem("petUnlockedLocal");
-        timesPetted = Number(localStorage.getItem("timesPettedLocal"));
-        whatDoesDNWMeanKnown = localStorage.getItem("petUnlockedLocal");
+        } else {
+          clicks = Number(localStorage.getItem("clicksLocal"));
+          multiplier = Number(localStorage.getItem("multiplierLocal"));
+          cPCBought = localStorage.getItem("cPCBoughtLocal");
+          bagelAmount = Number(localStorage.getItem("bagelAmountLocal"));
+          eBayBought = localStorage.getItem("eBayBoughtLocal");
+          childSizedCageAmount = Number(localStorage.getItem("childSizedCageAmountLocal"));
+          children = Number(localStorage.getItem("childrenLocal"));
+          prestigePoints = Number(localStorage.getItem("prestigesPointsLocal"));
+          rebirthPoints = Number(localStorage.getItem("rebirthPointsLocal"));
+          ascensionPoints = Number(localStorage.getItem("ascensionPointsLocal"));
+          reincarnationPoints = Number(localStorage.getItem("reincarnationPointsLocal"));
+          evolutionPoints = Number(localStorage.getItem("evolutionPointsLocal"));
+          transcentionPoints = Number(localStorage.getItem("transcentionPointsLocal"));
+          prestiges = Number(localStorage.getItem("prestigesLocal"));
+          rebirths = Number(localStorage.getItem("rebirthsLocal"));
+          ascensions = Number(localStorage.getItem("ascensionsLocal"));
+          reincarnations = Number(localStorage.getItem("reincarnationsLocal"));
+          evolutions = Number(localStorage.getItem("evolutionsLocal"));
+          transenctions = Number(localStorage.getItem("transcentionsLocal"));
+          currenceyKeyBought = localStorage.getItem("currencyKeyBoughtLocal");
+          petUnlocked = localStorage.getItem("petUnlockedLocal");
+          timesPetted = Number(localStorage.getItem("timesPettedLocal"));
+          whatDoesDNWMeanKnown = localStorage.getItem("petUnlockedLocal");
+        };
         
         function increaseClicks() {
           clicks += (1 * multiplier);
