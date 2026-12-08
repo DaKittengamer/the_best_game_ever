@@ -85,8 +85,10 @@
     
       <h2>Changelog:</h2>
       <p><span id="whatDoesDNWMeanDisplay">Buy the "Find out what DNW means" prestige upgrade to find out what DNW means</span></p>
+      <p>12/8/2026 - v1.2.2</p>
+      <p>  - Removed autosave feature to try and fix buttons not working</p>
       <p>12/8/2026 - v1.2.1.2</p>
-      <p>  - Fixed buttons not working</p>
+      <p>  - Fixed buttons not working (DNW)</p>
       <p>12/4/2026 - v1.2.1.1</p>
       <p>  - Fixed buttons not working (DNW)</p>
       <p>11/19/2026 - v1.2.1</p>
@@ -120,7 +122,7 @@
 
       <script>
         const tickRate = 50;
-        if (Number(localStorage.getItem("clicks")) === 0) {
+        //if (Number(localStorage.getItem("clicks")) === 0) {
           let clicks = 0;
         	let multiplier = 1;
       	  let cPCBought = false;
@@ -154,7 +156,7 @@
           let nextPetColorUnlockAtDisplayVisible = false;
           let nextPetColorUnlockAt = 10;
           let whatDoesDNWMeanKnown = false;
-        } else {
+        /*} else {
           clicks = Number(localStorage.getItem("clicksLocal"));
           multiplier = Number(localStorage.getItem("multiplierLocal"));
           cPCBought = localStorage.getItem("cPCBoughtLocal");
@@ -178,7 +180,7 @@
           petUnlocked = localStorage.getItem("petUnlockedLocal");
           timesPetted = Number(localStorage.getItem("timesPettedLocal"));
           whatDoesDNWMeanKnown = localStorage.getItem("petUnlockedLocal");
-        };
+        };*/
         
         function increaseClicks() {
           clicks += (1 * multiplier);
@@ -619,7 +621,7 @@
           if (nextPetColorUnlockAtDisplayVisible === true) {
             document.getElementById("nextPetColorUnlockAtDisplay").textContent = `The next pet color unlocks at ${nextPetColorUnlockAt} pets`;
           };
-          localStorage.setItem("clicksLocal", clicks.toString());
+          /*localStorage.setItem("clicksLocal", clicks.toString());
           localStorage.setItem("multiplierLocal", multiplier.toString());
           localStorage.setItem("cPCBoughtLocal", cPCBought);
           localStorage.setItem("bagelAmountLocal", bagelAmount.toString());
@@ -640,7 +642,7 @@
           localStorage.setItem("transcentionsLocal", transcentions.toString());
           localStorage.setItem("currencyKeyBoughtLocal", currencyKeyBought);
           localStorage.setItem("petUnlockedLocal", petUnlocked);
-          localStorage.setItem("timesPettedLocal", timesPetted.toString());
+          localStorage.setItem("timesPettedLocal", timesPetted.toString());*/
           if (eBayBought === true) {
             document.getElementById("eBaySectionHeader").textContent = "ebay";
           	document.getElementById("childSizedCage").removeAttribute("hidden");
