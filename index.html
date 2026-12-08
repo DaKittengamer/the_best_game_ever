@@ -85,8 +85,10 @@
     
       <h2>Changelog:</h2>
       <p><span id="whatDoesDNWMeanDisplay">Buy the "Find out what DNW means" prestige upgrade to find out what DNW means</span></p>
+      <p>12/8/2026 - v1.2.1.2</p>
+      <p>  - Fixed buttons not working</p>
       <p>12/4/2026 - v1.2.1.1</p>
-      <p>  - Fixed game being broken</p>
+      <p>  - Fixed buttons not working (DNW)</p>
       <p>11/19/2026 - v1.2.1</p>
       <p>  - Added prestige upgrade for finding out what DNW means</p>
       <p>  - Fixed pet canvas not being hidden by default</p>
@@ -118,40 +120,40 @@
 
       <script>
         const tickRate = 50;
-        if (Number(localStorage.getItem("clicksLocal")) !== 0) {
-        let clicks = 0;
-      	let multiplier = 1;
-      	let cPCBought = false;
-      	let bagelAmount = 0;
-      	let eBayBought = false;
-      	let childSizedCageAmount = 0;
-      	let children = 0;
-      	let tick = 0;
-      	let prestigePoints = 0;
-      	let rebirthPoints = 0;
-      	let ascensionPoints = 0;
-      	let reincarnationPoints = 0;
-      	let evolutionPoints = 0;
-        let transcentionPoints = 0;
-      	let prestiges = 0;
-      	let rebirths = 0;
-      	let ascensions = 0;
-      	let reincarnations = 0;
-      	let evolutions = 0;
-      	let transcentions = 0;
-      	let currencyKeyBought = false;
-        let petUnlocked = false;
-        var petIcon;
-        let javascriptPetCanvas = document.getElementById("petCanvas");
-        let petCanvasContext = javascriptPetCanvas.getContext("2d");
-        var random;
-        let destinationY = 0;
-        let destinationX = 0;
-        let movesLeft = 0;
-        let timesPetted = 0;
-        let nextPetColorUnlockAtDisplayVisible = false;
-        let nextPetColorUnlockAt = 10;
-        let whatDoesDNWMeanKnown = false;
+        if (Number(localStorage.getItem("clicks")) === 0) {
+          let clicks = 0;
+        	let multiplier = 1;
+      	  let cPCBought = false;
+      	  let bagelAmount = 0;
+      	  let eBayBought = false;
+      	  let childSizedCageAmount = 0;
+      	  let children = 0;
+      	  let tick = 0;
+      	  let prestigePoints = 0;
+      	  let rebirthPoints = 0;
+      	  let ascensionPoints = 0;
+      	  let reincarnationPoints = 0;
+      	  let evolutionPoints = 0;
+          let transcentionPoints = 0;
+      	  let prestiges = 0;
+      	  let rebirths = 0;
+      	  let ascensions = 0;
+      	  let reincarnations = 0;
+      	  let evolutions = 0;
+      	  let transcentions = 0;
+      	  let currencyKeyBought = false;
+          let petUnlocked = false;
+          var petIcon;
+          let javascriptPetCanvas = document.getElementById("petCanvas");
+          let petCanvasContext = javascriptPetCanvas.getContext("2d");
+          var random;
+          let destinationY = 0;
+          let destinationX = 0;
+          let movesLeft = 0;
+          let timesPetted = 0;
+          let nextPetColorUnlockAtDisplayVisible = false;
+          let nextPetColorUnlockAt = 10;
+          let whatDoesDNWMeanKnown = false;
         } else {
           clicks = Number(localStorage.getItem("clicksLocal"));
           multiplier = Number(localStorage.getItem("multiplierLocal"));
